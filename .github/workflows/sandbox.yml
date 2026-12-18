@@ -1,0 +1,10 @@
+name: Sandbox
+on: [push, pull_request]
+permissions: {}
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Confirm the sandbox
+        run: test "$GITHUB_REPOSITORY" = "Ahmed-chouaya/forge-release-sandbox"
